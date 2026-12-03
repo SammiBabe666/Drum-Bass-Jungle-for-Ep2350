@@ -8,4 +8,4 @@ The named files are the same four sounds for your own packs, ND FX Maker or Samp
   laser-zap.wav (3.wav): Three fast falling FM zaps with short repeats.
   riser.wav (4.wav): Filtered noise and a rising saw that build into a short impact. For drops.
 
-Synthesised from scratch. Not tested on hardware.
+Synthesised from scratch. CC BY 4.0, credit "Nola Drift". Not tested on hardware.

@@ -95,7 +95,7 @@ So there are two different things here, and they're complementary, not the same:
 
 ### Jungle Chopper characters
 
-The pack's position 4 is the **STUTTER** character. Three more characters are in `Concrete-Rainforest/fx/jungle-chopper-characters/` as single-position files: swap one in with ND FX Maker on the hub, or paste it over position 4 in `config.json` (each is validated in that slot).
+The pack's position 4 is the **STUTTER** character. Three more characters are in `Concrete-Rainforest/fx/jungle-chopper-characters/` as single-position files: pick them in [ND FX Maker](https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/build.html) on the hub (under "jungle chopper characters"), or paste one over position 4 in `config.json` (each is validated in that slot).
 
 | # | Effect | What it does | Handle | Shake | LFO |
 |---|---|---|---|---|---|
@@ -143,5 +143,9 @@ Every other effect works at any tempo.
   - Jungle FX Arsenal (install-ready): 368 KB of about 960 KB usable (38%)
 - Every sound is synthesised from scratch in code (oscillators, noise and filters): no samples from records, no recorded voices.
 - **Not tested on hardware.** These files were checked against the guide and the hub's validators, not on a physical EP-2350. If something behaves differently on your mic, the [Recovery & Safety Center](https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/recovery.html) will help you back out.
+
+## Licence
+
+Sounds and presets: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Free for any music, including commercial releases. Please credit "Nola Drift".
 
 Unofficial fan project. EP-2350 and FX-MIC are products of Teenage Engineering; these packs are not made, endorsed or supported by them.

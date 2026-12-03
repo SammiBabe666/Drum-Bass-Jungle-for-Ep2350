@@ -15,4 +15,5 @@ Sounds (white button):
   4.wav break-injection (startstop)
 
 No tempo sync on the mic: rhythmic rates are fixed, tune by ear.
+CC BY 4.0: free for any music, including commercial releases. Credit "Nola Drift".
 Not tested on hardware. Guide: https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/drum-bass-jungle.html
