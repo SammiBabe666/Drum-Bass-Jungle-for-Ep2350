@@ -59,7 +59,7 @@ Orange button: the mic's own clean position, then positions 1–4 are this pack'
 |---|---|---|---|---|---|
 | 1 | **DUSTY BREAKS** | Warm tape colour: soft saturation, low-mid weight, dark top and slow wow. Handle degrades the tape, shake drags the pitch like a stretched cassette. | saturation mix 0.25 → 0.75 (degradation) | harmony pitch 1.00 → 0.97 (tape drag) | harmony pitch ±0.004, sine, speed 0.5 (wow) |
 | 2 | **PIRATE FREQUENCY** | Narrow-band radio voice with transmission hiss and fading signal. Handle tunes from clear to degraded, shake hits an interference burst. | highpass 0.08 → 0.48 (clear → narrow radio) | ring mix 0.03 → 0.43 (interference burst) | lowpass ±0.06, random, speed 4.0 (fading signal) |
-| 3 | **DUB CANOPY** | Dub echoes with filtered feedback and spring reverb. Handle opens the echo depth, shake throws an echo accent. | echo level 0.30 → 0.80 | echo feedback 0.42 → 0.64 (echo accent) | echo lowpass ±0.1, sine, speed 0.17 (slow dub sweep) |
+| 3 | **DUB CANOPY** | Dub echoes with filtered feedback and spring reverb. Handle opens the echo depth, shake throws an echo accent. | echo level 0.30 → 0.80 | echo feedback 0.39 → 0.59 (echo accent) | echo lowpass ±0.1, sine, speed 0.17 (slow dub sweep) |
 | 4 | **JUNGLE CHOPPER** | Signature. A random-step gate chops your live voice over short repeats: cut, repeat, rearrange. Handle speeds up the chops, shake fires a stutter burst. | lfo speed 5.5 → 8.0 (handle → lfo speed, depth 2.5): faster chops | delay feedback 0.38 → 0.64 (stutter burst) | delay dry level 0 ↔ 1, random steps, speed 5.5 |
 
 | File | Sound | Play mode | Description |
@@ -101,7 +101,7 @@ The pack's position 4 is the **STUTTER** character. Three more characters are in
 |---|---|---|---|---|---|
 | 1 | **JUNGLE CHOPPER** | Signature. A random-step gate chops your live voice over short repeats: cut, repeat, rearrange. Handle speeds up the chops, shake fires a stutter burst. | lfo speed 5.5 → 8.0 (handle → lfo speed, depth 2.5): faster chops | delay feedback 0.38 → 0.64 (stutter burst) | delay dry level 0 ↔ 1, random steps, speed 5.5 |
 | 2 | **JC MACHINE GUN** | Jungle Chopper character: hard square (on/off) gate, almost no tail, punchy grit. Handle speeds up the gate, shake overdrives the burst. | lfo speed 6.5 → 8.0 (handle → lfo speed, depth 1.5) | distortion amount 6 → 26 | delay dry level 0 ↔ 1, square, speed 6.5 |
-| 3 | **JC GHOST REPEAT** | Jungle Chopper character: a sawtooth fade on the voice, longer echoes and a spring tail. Handle adds ghosts, shake throws the echoes. | echo feedback 0.43 → 0.64 (more ghosts) | echo level 0.40 → 0.80 (echo throw) | delay dry level ±0.5, sawtooth, speed 2.75 |
+| 3 | **JC GHOST REPEAT** | Jungle Chopper character: a sawtooth fade on the voice, longer echoes and a spring tail. Handle adds ghosts, shake throws the echoes. | echo feedback 0.28 → 0.59 (more ghosts) | echo level 0.40 → 0.80 (echo throw) | delay dry level ±0.5, sawtooth, speed 2.75 |
 | 4 | **JC RAVE CUT** | Jungle Chopper character: random-step cuts with a resonant band and glitch ring on demand. Handle speeds the cuts, shake glitches the transition. | lfo speed 5.5 → 8.0 (handle → lfo speed, depth 2.5) | ring mix 0 → 0.5, frequency 1800 (glitch; ring is off at rest) | delay dry level 0 ↔ 1, random steps, speed 5.5 |
 
 ## Jungle FX Arsenal
@@ -145,7 +145,7 @@ Every other effect works at any tempo.
 
 - Every `config.json` and effect file uses only the blocks and parameters in the EP-2350 guide (sections 7.3–7.11) and passes the hub's two validators (ND Custom FX Forge's and the Recovery & Safety Center's): four presets, SAMPLE in every chain with a trigger, every handle/shake/LFO target inside its documented range, LFO shapes from the guide's four.
 - Handle → LFO speed (`"target": "lfo"`) is documented in the guide; Breakneck and Jungle Chopper use it to speed up the gate. Handle → LFO speed never takes an LFO above 8.0.
-- Feedback safety: with the handle fully pushed, a shake at its peak and the LFO at its top, every DELAY stays at echo ≤ 0.7 and echo + cross-feed ≤ 0.8, and every REVERB at time ≤ 0.9, so repeats always die away instead of building up.
+- Feedback safety: with the handle fully pushed, a shake at its peak and the LFO at its top, every DELAY stays at echo ≤ 0.6 and echo + cross-feed ≤ 0.75, and every REVERB at time ≤ 0.75 and wet ≤ 0.6, so repeats and tails always die away instead of building up or ringing on by themselves.
 - Samples: WAV, 22,050 Hz, mono, 16-bit PCM (the guide allows 8/16/24-bit or 32-bit float, mono or stereo, up to 96 kHz). Peaks at −1 dBFS, no clipped samples.
 - Storage (the guide says about 1 MB in total), counted in 4 KB blocks like the hub's tools:
   - Bassline Warfare: 428 KB of about 960 KB usable (44%)
