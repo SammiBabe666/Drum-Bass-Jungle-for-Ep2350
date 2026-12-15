@@ -159,3 +159,7 @@ Every other effect works at any tempo.
 Sounds and presets: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Free for any music, including commercial releases. Please credit "Nola Drift".
 
 Unofficial fan project. EP-2350 and FX-MIC are products of Teenage Engineering; these packs are not made, endorsed or supported by them.
+
+## Compliance
+
+Self-audited for intellectual property, licensing and trademark issues on 14 December 2026: see [COMPLIANCE_AUDIT.md](COMPLIANCE_AUDIT.md).
